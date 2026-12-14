@@ -1,0 +1,10 @@
+{
+  "name": "dansugc",
+  "version": "1.0.0",
+  "description": "DansUGC is a library of 10,000+ UGC reaction clips filmed by real people, never AI. Search, preview and license clips for TikTok and Meta ads from your agent.",
+  "mcpServers": {
+    "dansugc": {
+      "httpUrl": "https://dansugc.com/mcp"
+    }
+  }
+}
